@@ -1,0 +1,2 @@
+Weighted boxes passing: 109257
+Equality cases (c, d, sign): [(5, 1, 1)]

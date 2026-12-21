@@ -1,0 +1,2 @@
+Digit patterns passing: 1088798
+All counts below 2^14 passed.

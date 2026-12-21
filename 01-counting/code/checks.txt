@@ -1,0 +1,18 @@
+K=2, h≤150000, candidates=8529197, pairs=853545, prime loss=6.23715461
+  first later pair: q=119, C=1, j=3, B_prev=25, B=144
+  first later pair at prime q: q=719, C=2, j=3, B_prev=81, B=800
+K=3, h≤150000, candidates=8529198, pairs=548746, prime loss=2.04318123
+  first later pair: q=989, C=1, j=3, B_prev=100, B=1089
+  first later pair at prime q: q=166319, C=6, j=3, B_prev=3025, B=169344
+K=4, h≤150000, candidates=8529198, pairs=400763, prime loss=1.11732892
+  first later pair: q=4895, C=1, j=3, B_prev=289, B=5184
+  first later pair at prime q: q=531359, C=5, j=3, B_prev=6561, B=537920
+K=5, h≤150000, candidates=8529198, pairs=313930, prime loss=0.51733949
+  first later pair: q=17549, C=1, j=3, B_prev=676, B=18225
+  first later pair at prime q: q=438899, C=3, j=3, B_prev=5776, B=444675
+K=6, h≤150000, candidates=8529198, pairs=257039, prime loss=0.58547060
+  first later pair: q=50615, C=1, j=3, B_prev=1369, B=51984
+K=7, h≤150000, candidates=8529198, pairs=217017, prime loss=0.24256978
+  first later pair: q=124949, C=1, j=3, B_prev=2500, B=127449
+K=8, h≤150000, candidates=8529198, pairs=187381, prime loss=0.21497026
+  first later pair: q=274559, C=1, j=3, B_prev=4225, B=278784

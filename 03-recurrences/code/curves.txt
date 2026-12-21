@@ -1,0 +1,4 @@
+n_6 = 3361 is prime and 1 modulo 840
+n_14 = 4478554081 is prime and 1 modulo 840
+Checked 10,000 polynomial examples and the identities at Pell indices through 1,000.
+Checked the rational-zero example on 250 multiples of four.

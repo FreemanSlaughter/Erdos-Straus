@@ -1,0 +1,1 @@
+h <= 500: 405626 reduced residues, 9472 hits, 623 double hits.

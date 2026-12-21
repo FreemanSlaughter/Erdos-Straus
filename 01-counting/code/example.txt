@@ -1,0 +1,16 @@
+Primes through 1000000 tested up to modulus 1000
+Uncovered at cutoff: 0
+303 1 915961 II.2
+287 1 361321 II.2
+259 1 167521 II.2
+239 1 996361 II.2
+188 1 144169 I.1
+164 2 225289 I.4
+D > 10 : 4832
+D > 20 : 1367
+D > 50 : 248
+D > 100 : 45
+D > 200 : 4
+D > 500 : 0
+D > 1000 : 0
+Class tables agreed for every modulus through 1000. Example identity verified.

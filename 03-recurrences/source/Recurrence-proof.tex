@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,fontspec,xcolor}
+\usepackage{microtype}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\pagestyle{empty}
+\definecolor{deep}{HTML}{152F49}
+\definecolor{teal}{HTML}{12616B}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.07}
+\newcommand{\step}[1]{\textsf{\bfseries\color{teal}#1}\enspace}
+\begin{document}
+{\sffamily\small\color{teal}\bfseries UNIT FRACTIONS\quad / \quad ELEMENTARY PROOF\hfill RESEARCH DRAFT}\par
+{\sffamily\bfseries\color{deep}\LARGE Erdős–Straus on a family of recurrences}\par
+\step{Theorem.} Fix an integer \(u\ge3\) with \(u\equiv3\pmod4\). Define
+\[
+ S_0=1,\qquad S_1=u,\qquad S_{j+2}=2uS_{j+1}-S_j .
+\]
+For every \(r=3^i\) with \(i\ge0\) and every integer \(m>r\), put \(n=S_m-S_r+1\). There are positive integers \(x,y,z\) with \(4/n=1/x+1/y+1/z\).
+
+\step{Proof.} Write \(S_j=T_j(u)\), where \(T_j\) is the Chebyshev polynomial of the first kind. For \(w=u+\sqrt{u^2-1}\) we have \(S_j=(w^j+w^{-j})/2\), so \(S_j\) is strictly increasing and
+\[
+ T_a(S_b)=S_{ab},\qquad 2T_a(u)T_b(u)=S_{a+b}+S_{|a-b|}.
+\]
+The recurrence gives \(S_j\equiv1\pmod8\) at even \(j\) and \(S_j\equiv u\pmod8\) at odd \(j\), since \(u^2\equiv1\pmod8\).
+
+\step{1. Even \(m\).} Then \(n\equiv3\pmod4\). Use \(x=(n+1)/4,\ y=z=2nx\).
+
+\step{2. Odd \(m\) with \(r\mid m\).} Put \(t=m/r,\ U=S_r,\ s=2U-1\). The product identity gives
+\[
+ n+s=T_t(U)+U=2T_{(t-1)/2}(U)T_{(t+1)/2}(U).
+\]
+Of the two indices on the right, let \(e\) be the even one. Write \(e=2^k l\) with \(l\) odd, so \(k\ge1\). Put \(D=T_{2^k}(U)\), \(b=2D\). Since \(T_l\) is an odd polynomial with integer coefficients, \(D\mid T_l(D)=T_e(U)\). Thus \(q=(n+s)/b\) is an integer.
+
+The particular power of two matters because
+\[
+ 2T_2(V)+1=(2V-1)(2V+1).
+\]
+Starting at \(V=U\) and repeatedly doubling the index gives \(s\mid 2D+1\). Therefore \(bq=n+s\) implies \(q\equiv-n\pmod s\). Also \(D\equiv1\pmod4\) and \((n+s)/2\equiv U\equiv3\pmod4\), so \(q\equiv3\equiv-n\pmod4\). As \(s\) is odd, \(M=(n+q)/(4s)\) is integral. Take
+\[
+ \boxed{(x,y,z)=(bnM,\ sM,\ bsM)}.
+\]
+Indeed \(4bsM=bn+bq=bn+n+s\), which is the desired equation after clearing denominators.
+
+\step{3. Odd \(m\) with \(r\nmid m\).} Let \(d\) be the largest power of three dividing \(m\). Then \(3\mid r/d\) and \(3\nmid m/d\). Set \(V=S_d,\ q=2V+1\equiv7\pmod8\). Modulo \(q\), the recurrence for \(T_j(V)\) repeats \(1,-1/2,-1/2\), as \(2V\equiv-1\). Thus \(S_m\equiv-1/2,\ S_r\equiv1\), giving \(q\mid 2n+1\). Set \(b=(2n+1)/q,\ M=(q+1)/8\). Take
+\[
+ \boxed{(x,y,z)=(Mb,\ 2Mn,\ 2Mbn)}.
+\]
+This works because \(8Mb=2n+1+b\). All three cases give positive integers. \hfill\(\square\)
+
+\medskip\hrule\medskip
+\step{Example.} With \(u=3,\ r=1,\ m=5\) the second case gives
+\[
+ \frac4{3361}=\frac1{865}+\frac1{29410}+\frac1{19769402}.
+\]
+{\small The theorem covers this family. The general conjecture remains open in this investigation.}
+\end{document}

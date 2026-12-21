@@ -1,0 +1,8 @@
+Primes through 1000000 checked: 78498
+{'elementary': 39323, 'direct sum': 32068, 'direct product': 6612, 'inverse sum': 494, 'inverse product': 1}
+First prime with largest first q: (830041, 1840, 'inverse sum', (214728, 6173430, 20496800042520))
+Example: 3361 (116, 'direct sum', (841, 974690, 28266010))
+Example: 132721 (188, 'direct product', (33182, 632482102, 118900364107))
+Example: 23453015041 (356, 'inverse sum', (5929133016, 527692838424, 2062664679431009122564))
+Recurrence checks via binary doubling: 16975
+Example u=3, r=1, m=5: (3361, (865, 29410, 19769402))

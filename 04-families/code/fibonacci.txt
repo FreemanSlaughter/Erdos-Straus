@@ -1,0 +1,10 @@
+row 7 modulus 5 residue 0
+row 55 modulus 615 residue 604
+row 103 modulus 15 residue 13
+row 151 modulus 15 residue 7
+row 199 modulus 31 residue 22
+row 199 modulus 28 residue 25
+Prime certificate verified for 28944668049352441 with triple (7236167012338111, 71301600722315244999050517507728, 3351175233948816514955374322863216)
+Checked both families through index 6000 with 11996 triples.
+Shifted family branches: {'3 mod 4': 2000, 'F_m': 1000, 'scale-3': 1250, '7': 50, 'n+1': 500, 'Lucas split': 623, 'Fibonacci split': 375, '199': 50, '55': 50, '151': 50, '103': 50}
+At m=17: (3193, (799, 868496, 40819312), 'Lucas split')

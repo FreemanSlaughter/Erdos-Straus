@@ -1,0 +1,1 @@
+Verified scaled triples by construction: {'even index': 21200, 'polynomial': 15840, 'odd multiplier': 1409}

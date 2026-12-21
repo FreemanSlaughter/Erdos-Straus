@@ -1,0 +1,3 @@
+p=132721, q=4159, N=34220: (75, 60) by sign. Generates full group, misses required targets.
+p=132721, q=4159, N=137996660: (71, 56) by sign. Generates full group, misses required targets.
+p=132721, q=11: solution 33183, 400452444, 1968461067412

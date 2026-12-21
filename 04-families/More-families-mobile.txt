@@ -1,0 +1,175 @@
+Erdos-Straus  /  More infinite families
+
+1. More infinite families
+
+The Erdos-Straus conjecture asks for three positive integers x, y and z that satisfy
+
+4/n = 1/x + 1/y + 1/z
+
+for every integer n at least 2. This note proves the equation for several infinite families. The full conjecture remains open.
+
+Fibonacci and Leonardo numbers
+
+Start F with 0 and 1. Each new term is the sum of the previous two. For every m at least 3, both families work.
+
+F(m)       2, 3, 5, 8, 13, ...
+2F(m) - 1  3, 5, 9, 15, 25, ...
+
+The second row gives the Leonardo numbers greater than 1. Section 2 of the full paper goes further. Divide any positive Fibonacci or Lucas number by any other. Every whole number above 1 you get this way works too.
+
+Binary geometric sums
+
+Write a row of at least two ones in binary. Put the same number of zeros between consecutive ones. Every integer you can make this way works, including 111, 10101 and 1001001 in binary.
+
+What is established
+
+The following pages give the proofs for the two rows and for binary geometric sums. These are internally checked research drafts. Priority has not been established.
+
+2. Three starting rules
+
+A triple lists the three denominators x, y and z. If a triple works for a divisor v of n, multiply its entries by n/v to get a triple for n.
+
+1 / Easy inputs
+
+For 2 use (1, 2, 2). For 5 use (2, 4, 20). If n leaves remainder 3 after division by 4, put a = (n+1)/4 and take
+
+(a, 2na, 2na).
+
+2 / A divisor of n+1
+
+If q divides n+1 and is 3 modulo 4, set b = (n+1)/q and d = (q+1)/4. Take
+
+(bd, nd, nbd).
+
+This works since 4bd = n+1+b. It covers n equal to 2 modulo 3 by using q = 3.
+
+3 / A divisor of (n+3)/4
+
+If x = (n+3)/4 is an integer, find a divisor q of x that is 2 modulo 3. Then take
+
+x
+nx(q+1)/3
+nx(q+1)/(3q)
+
+The last two reciprocals sum to 3/(nx), exactly what remains after subtracting 1/x from 4/n. Products such as nx mean n times x.
+
+3. The Fibonacci proof
+
+Let L be the Lucas sequence starting at 2 and 1, with the same addition rule as F. For even j, the Fibonacci addition formulas give
+
+F(k)L(j) = F(k+j) + F(k-j).
+
+This follows by induction from the recurrences, or by the root formulas. Extending backwards gives F(-1) = 1.
+
+Choose a Lucas divisor
+
+For positive even j, let d be the largest power of two dividing j. Then L(d) divides L(j). Indeed, L(id) starts at 2 and L(d), and each next term is L(d) times the last term minus the term before it. Every odd i gives a multiple of L(d).
+
+Starting at L(2) = 3 and doubling the index gives L(4) = 7 and L(8) = 47, using
+
+L(2d) = L(d)^2 - 2.
+
+So L(d) is always 3 modulo 4, and for d at least 8 it is also 2 modulo 3.
+
+Apply rule 2
+
+For odd m choose j as the even one of (m-1)/2 and (m+1)/2. Call the other k. For m equal to 2 modulo 4 use j = m/2-1 and k = m/2+1. In either case
+
+F(m) + 1 = F(k)L(j).
+
+Use rule 2 with q = L(d). If 4 divides m, then 3 divides F(m), so scale from 3 instead.
+
+4. The Leonardo proof
+
+Let n = 2F(m) - 1. If F(m) is even, use rule 1. If F(m) is 3 modulo 4, use rule 2 with q = F(m). If F(m) is not 1 modulo 3, then n is a multiple of 3 or is 2 modulo 3. Both are solved.
+
+The remaining indices
+
+Only F(m) equal to 1 modulo 12 remains. The Fibonacci residues modulo 12 repeat after 24 steps. The indices giving 1 are
+
+m = 1, 2, 7, 17, 23  (mod 24).
+
+Use the same j, k and d as on page 3. Then j is a multiple of 4, and
+
+x = (n+3)/4 = F(k)L(j)/2.
+
+If 8 divides j, rule 3 works with q = L(d). This is odd and 2 modulo 3.
+
+If j is 4 modulo 8 and 3 does not divide k, take q = F(k). Here k is 3, 5 or 6 modulo 8, so F(k) is 2 modulo 3. It is odd since 3 does not divide k. Both facts follow from the recurrence.
+
+What is left
+
+For even m in the list, k is 2 modulo 12. For odd m, j equal to 4 modulo 8 and k divisible by 3 force m equal to 7 or -7 modulo 48. Page 5 handles exactly these cases.
+
+5. Five remaining classes
+
+Choose h = m or -m so that h is 7 modulo 48. Since m is odd, F(h) = F(m). Reduce h modulo 240. The recurrence gives these five rows.
+
+h       residue of n
+7       0 modulo 5
+55      -11 modulo 615
+103     -2 modulo 15
+151     7 modulo 15
+199     22 modulo 31 and
+        -3 modulo 28
+
+To check the table, start at (0,1) modulo each modulus and replace (a,b) by (b,a+b). The starting pair returns after 240 steps. Read 2a-1 at the listed step.
+
+Use the row to get a triple
+
+At 7, scale from 5. For the next three rows take (a,c,q) as follows.
+
+55    (11, 1, 615)
+103   (2, 1, 15)
+151   (1, 2, 15)
+
+Set b = (cn+a)/q and M = (q+1)/(4ac). Use (abM, acMn, bcMn), since 4abcM = cn+a+b.
+
+At 199 set b = (7n+1)/31 and M = (n+31)/28. Use (7bnM, 7M, bM), since 28bM = bn+7n+1. All quotients are integers by the table. This completes the Leonardo proof.
+
+6. Binary geometric sums
+
+Write R(m,U) for the sum of the first m powers of U, starting with 1. We want n = R(m,2^a) for any a at least 1 and m at least 2.
+
+A divisibility fact
+
+If c and m are coprime, R(m,U) divides R(m,U^c). Indeed U^m equals 1 modulo R(m,U). The exponents 0, c, 2c and so on run through all residues modulo m once.
+
+Choose a smaller input
+
+Begin with c = a. While c and m have a common factor, divide c by their greatest common divisor. Set A = a/c and U = 2^A. Now
+
+N = R(m,U) divides n.
+q = 2^(m+1) - 1 divides UN+1.
+
+The first claim uses the divisibility fact. For the second, every prime in A divides m. Thus A is coprime to m+1, and the same fact for length m+1 and base 2 gives the claim.
+
+Reduce the exponent
+
+Let y be the remainder of A divided by m+1. It lies between 1 and m. Since 2^(m+1) is 1 modulo q, the number 2^y * N + 1 is divisible by q. This supplies the divisor for the final step.
+
+7. The binary construction
+
+Keep the notation from page 6. If y is smaller than m, take b = 1 and c = 2^y. If y = m, multiply the congruence by two to see that q divides N+2. Then take b = 2 and c = 1.
+
+Both choices make the following integers.
+
+M = (q+1)/(4bc)
+D = (cN+b)/q
+K = n/N
+
+Since 4MbcD = cN+b+D, a triple for n is
+
+(KMbD, KMNbc, KMNDc).
+
+Example
+
+For a = 3 and m = 3, the binary number 1001001 is 73 in decimal. Here N = 73, q = 15, b = 2, c = 1, M = 2, D = 5 and K = 1. Thus
+
+4/73 = 1/20 + 1/292 + 1/730.
+
+Why the additional families matter
+
+The earlier Chebyshev family has odd-index values equal to 1 modulo 32. Its even-index values are 3 modulo 4. The Leonardo numbers for m = 79 + 240j, with j at least zero, are 25 modulo 32 and 1 modulo 840. This follows from the Fibonacci period modulo 1680.
+
+The first such value, 28,944,668,049,352,441, is prime. Section 1 of the full paper gives a certificate. The argument makes no claim of infinitely many primes in this sequence.

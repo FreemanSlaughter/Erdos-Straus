@@ -1,0 +1,2 @@
+Index pairs through 300 {'F/F': 1615, 'F/L': 1026, 'L/F': 774, 'L/L': 938}
+Verified 4353 triples across all pairings (values may overlap).

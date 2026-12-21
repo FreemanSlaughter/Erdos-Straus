@@ -1,0 +1,109 @@
+Erdos-Straus  /  A recurrence family
+
+1. The recurrence theorem
+
+Choose an integer u at least 3 that leaves remainder 3 when divided by 4. The first choices are 3, 7, 11 and 15.
+
+Build the sequence
+
+S(0) = 1
+S(1) = u
+S(j+2) = 2u * S(j+1) - S(j)
+
+Here j starts at zero. Choose any integer k at least zero and set r = 3^k. So r can be 1, 3, 9, 27, and so on. Choose any integer m greater than r.
+
+What the construction proves
+
+n = S(m) - S(r) + 1
+4/n = 1/x + 1/y + 1/z
+
+For every such n, the proof gives positive integers x, y and z. The general Erdos-Straus conjecture for every integer n at least 2 remains open.
+
+Example
+
+For u = 3, k = 0 and m = 5, the sequence begins 1, 3, 17, 99, 577, 3363. This gives n = 3363 - 3 + 1 = 3361.
+
+4/3361 = 1/865 + 1/29410
+         + 1/19769402
+
+2. How the proof works
+
+Let T(j, v) be term j of the sequence with starting value v. Then S(j) = T(j, u).
+
+Why the sequence factors
+
+Put w = u + sqrt(u^2 - 1). Substitution into the recurrence gives the first identity below. The next two follow by taking powers and multiplying.
+
+S(j) = (w^j + w^(-j))/2
+T(a, S(b)) = S(a * b)
+2 * S(a) * S(b)
+  = S(a+b) + S(|a-b|)
+
+Here |a-b| means the absolute difference. The first formula also shows that S(j) increases strictly, so n is at least 2.
+
+Remainders modulo 8
+
+Since u is odd, u^2 leaves remainder 1 modulo 8. The recurrence then alternates between the remainders of 1 at even indices and u at odd indices.
+
+Case 1 / Even m
+
+Since r is odd, n leaves remainder 3 modulo 4. Take the following integers.
+
+x = (n+1)/4
+y = z = 2 * n * x
+
+They work because 4x = n+1.
+
+3. An odd multiple of r
+
+Case 2 / Odd m divisible by r
+
+Set t = m/r, U = S(r) and s = 2U - 1. Put A = (t-1)/2 and B = (t+1)/2. The product identity gives
+
+n+s = T(t, U) + U
+    = 2 * T(A, U) * T(B, U).
+
+Exactly one of A and B is even. Call it e. Let h be the largest power of two dividing e, so e/h is odd. Set D = T(h, U) and b = 2D.
+
+The recurrence makes T(j, v) an odd polynomial in v with integer coefficients whenever j is odd. Thus T(e, U) = T(e/h, D) is divisible by D. It follows that q = (n+s)/b is an integer.
+
+Why doubling works
+
+2 * T(2, v) + 1
+  = (2v - 1) * (2v + 1)
+
+Repeated doubling from U shows that s divides 2D+1. Since bq = n+s, this implies s divides n+q.
+
+Modulo 4, D leaves remainder 1 and (n+s)/2 leaves remainder 3. So q leaves remainder 3, while n leaves remainder 1. Since s is odd, 4s divides n+q.
+
+M = (n+q)/(4s)
+(x, y, z) = (bnM, sM, bsM)
+
+Juxtaposition means multiplication. The equation follows from 4bsM = bn + n + s.
+
+4. The remaining odd indices
+
+Case 3 / Odd m not divisible by r
+
+Let d be the largest power of three dividing m. Because r is a power of three that does not divide m, the integer r/d is divisible by 3, while m/d is not.
+
+V = S(d)
+q = 2V + 1
+
+The index d is odd. Therefore V leaves remainder 3 modulo 4, so q leaves remainder 7 modulo 8.
+
+A repeating pattern
+
+Modulo q, we have 2V equal to -1. The recurrence for T(j, V) therefore repeats the three values 1, -1/2 and -1/2. Division by two is valid modulo q because q is odd.
+
+By the composition identity, S(m) and S(r) are terms at indices m/d and r/d with starting value V. They are -1/2 and 1 modulo q, respectively. Thus q divides 2n+1.
+
+b = (2n+1)/q
+M = (q+1)/8
+(x, y, z) = (Mb, 2Mn, 2Mbn)
+
+The identity 8Mb = 2n+1+b verifies the equation.
+
+Conclusion
+
+The three cases cover every allowed m. Each construction gives three positive integer denominators.

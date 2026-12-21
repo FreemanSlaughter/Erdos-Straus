@@ -1,0 +1,4 @@
+Binary geometric sums: 5056
+Admissible index and modulus triples: 33258
+Base-eight sequence: 299
+Varying-base triples: 4750

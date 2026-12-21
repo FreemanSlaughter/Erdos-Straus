@@ -1,0 +1,4 @@
+Normalized checks 7600
+Original shifts with 4 dividing the base 3975
+Full shifted checks 13588
+Second normalized checks 6240

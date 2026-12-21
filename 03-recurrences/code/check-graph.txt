@@ -1,0 +1,5 @@
+Rows requiring direct counts: 634
+Largest prime cutoff: 2414
+Direct counts passing: 8520
+Exact fifth-shift counts and example identities passed.
+Second-step boxes passing: 19900

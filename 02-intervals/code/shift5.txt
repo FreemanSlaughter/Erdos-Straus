@@ -1,0 +1,6 @@
+p+1 has factors [2, 66361], nonresidues []
+p+2 has factors [3, 3, 14747], nonresidues []
+p+3 has factors [2, 2, 33181], nonresidues []
+p+4 has factors [5, 5, 5309], nonresidues []
+p+5 has factors [2, 3, 11, 2011], nonresidues [11, 2011]
+Verified the decomposition with denominators (33183, 400452444, 1968461067412)
